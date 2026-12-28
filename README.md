@@ -115,15 +115,7 @@ a threshold require enough power to distinguish near-compliance from breach, and
 small cohorts commonly fail tests that larger ones pass, not because the algorithm
 behaved differently but because the interval widened. The table above is that argument
 run to ground: one algorithm, one seed, four cohort sizes, and the verdict turns over
-between the second row and the third. The
-[full R analysis](https://github.com/RickPack/gale-shapley-fair-matching-synthetic) pools
-549 matched pairs across three synthetic survey years and passes equivalence pooled, but
-not in every individual year: 2023 (n = 173) and 2025 (n = 100) both fail the same ±5 pp
-margin their pooled figure clears, on point estimates barely different from the passing
-years'. Same mechanism as the table above, run on real-shaped data instead of a synthetic
-sweep. That repository's own
-[statistical power discussion](https://github.com/RickPack/gale-shapley-fair-matching-synthetic#statistical-power-and-the-boundary-problem)
-cites this demonstration as the isolated version of the same mechanism.
+between the second row and the third.
 
 Reproduce the figure with:
 
@@ -155,7 +147,7 @@ tests/test_fairmatch.py stability, similarity, and fairness-math tests
   test that reproduces R's `PropCIs::scoreci.mp(12, 19, 300)` to four decimals — arbitrary
   values with no relation to any study.
   The wider apparatus of the referenced research (year strata, the survey-weight grid,
-  sensitivity margins) is in the full R analysis linked above, not here.
+  sensitivity margins) is out of scope here.
 - Group labels ("junior"/"senior") and bios are synthetic stand-ins, not modeled on any
   real population.
 - The goal is clarity and correctness, not completeness. The code is short enough to read
